@@ -1,0 +1,6 @@
+{
+  "name": "학생 칭찬·도움·발전 점수 관리기",
+  "description": "학교 현장에서 학생들의 칭찬점수, 도움점수, 발전점수를 기록하고 Gemini AI로 종합 성장 리포트와 생활기록부 의견을 생성하는 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
